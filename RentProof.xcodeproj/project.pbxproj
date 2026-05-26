@@ -1,0 +1,463 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8B0A10012C00000100A00001 /* RentProofApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A10002C00000100A00001 /* RentProofApp.swift */; };
+		8B0A10032C00000100A00001 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A10022C00000100A00001 /* Models.swift */; };
+		8B0A10052C00000100A00001 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A10042C00000100A00001 /* AppModel.swift */; };
+		8B0A10072C00000100A00001 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A10062C00000100A00001 /* AuthService.swift */; };
+		8B0A10092C00000100A00001 /* CloudStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A10082C00000100A00001 /* CloudStore.swift */; };
+		8B0A100B2C00000100A00001 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A100A2C00000100A00001 /* NotificationService.swift */; };
+		8B0A100D2C00000100A00001 /* VideoStorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A100C2C00000100A00001 /* VideoStorageService.swift */; };
+		8B0A100F2C00000100A00001 /* CameraVideoPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A100E2C00000100A00001 /* CameraVideoPicker.swift */; };
+		8B0A102B2C00000100A00001 /* LeasePDFStorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A102A2C00000100A00001 /* LeasePDFStorageService.swift */; };
+		8B0A102D2C00000100A00001 /* PDFDocumentPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A102C2C00000100A00001 /* PDFDocumentPicker.swift */; };
+		8B0A10312C00000100A00001 /* SupabaseConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A10302C00000100A00001 /* SupabaseConfig.swift */; };
+		8B0A10362C00000100A00001 /* OpenAIConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A10352C00000100A00001 /* OpenAIConfig.swift */; };
+		8B0A10382C00000100A00001 /* LeaseAIReviewService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A10372C00000100A00001 /* LeaseAIReviewService.swift */; };
+		8B0A103A2C00000100A00001 /* PDFViewer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A10392C00000100A00001 /* PDFViewer.swift */; };
+		8B0A10112C00000100A00001 /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A10102C00000100A00001 /* AuthView.swift */; };
+		8B0A10132C00000100A00001 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A10122C00000100A00001 /* HomeView.swift */; };
+		8B0A10152C00000100A00001 /* LeaseReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A10142C00000100A00001 /* LeaseReviewView.swift */; };
+		8B0A10172C00000100A00001 /* PaymentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A10162C00000100A00001 /* PaymentsView.swift */; };
+		8B0A10192C00000100A00001 /* WalkthroughView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A10182C00000100A00001 /* WalkthroughView.swift */; };
+		8B0A101B2C00000100A00001 /* AreaDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A101A2C00000100A00001 /* AreaDetailView.swift */; };
+		8B0A101D2C00000100A00001 /* RentReminderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A101C2C00000100A00001 /* RentReminderView.swift */; };
+		8B0A101F2C00000100A00001 /* SummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A101E2C00000100A00001 /* SummaryView.swift */; };
+		8B0A10222C00000100A00001 /* RentProofTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0A10212C00000100A00001 /* RentProofTheme.swift */; };
+		8B0A10332C00000100A00001 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 8B0A10322C00000100A00001 /* Supabase */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		8B0A00012C00000100A00001 /* RentProof.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RentProof.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8B0A10002C00000100A00001 /* RentProofApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RentProofApp.swift; sourceTree = "<group>"; };
+		8B0A10022C00000100A00001 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		8B0A10042C00000100A00001 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		8B0A10062C00000100A00001 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		8B0A10082C00000100A00001 /* CloudStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudStore.swift; sourceTree = "<group>"; };
+		8B0A100A2C00000100A00001 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		8B0A100C2C00000100A00001 /* VideoStorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoStorageService.swift; sourceTree = "<group>"; };
+		8B0A100E2C00000100A00001 /* CameraVideoPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraVideoPicker.swift; sourceTree = "<group>"; };
+		8B0A102A2C00000100A00001 /* LeasePDFStorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeasePDFStorageService.swift; sourceTree = "<group>"; };
+		8B0A102C2C00000100A00001 /* PDFDocumentPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFDocumentPicker.swift; sourceTree = "<group>"; };
+		8B0A10302C00000100A00001 /* SupabaseConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseConfig.swift; sourceTree = "<group>"; };
+		8B0A10352C00000100A00001 /* OpenAIConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIConfig.swift; sourceTree = "<group>"; };
+		8B0A10372C00000100A00001 /* LeaseAIReviewService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaseAIReviewService.swift; sourceTree = "<group>"; };
+		8B0A10392C00000100A00001 /* PDFViewer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFViewer.swift; sourceTree = "<group>"; };
+		8B0A10102C00000100A00001 /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		8B0A10122C00000100A00001 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		8B0A10142C00000100A00001 /* LeaseReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaseReviewView.swift; sourceTree = "<group>"; };
+		8B0A10162C00000100A00001 /* PaymentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaymentsView.swift; sourceTree = "<group>"; };
+		8B0A10182C00000100A00001 /* WalkthroughView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalkthroughView.swift; sourceTree = "<group>"; };
+		8B0A101A2C00000100A00001 /* AreaDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AreaDetailView.swift; sourceTree = "<group>"; };
+		8B0A101C2C00000100A00001 /* RentReminderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RentReminderView.swift; sourceTree = "<group>"; };
+		8B0A101E2C00000100A00001 /* SummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummaryView.swift; sourceTree = "<group>"; };
+		8B0A10202C00000100A00001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8B0A10212C00000100A00001 /* RentProofTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RentProofTheme.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8B0A00022C00000100A00001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8B0A10332C00000100A00001 /* Supabase in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		8B0A00032C00000100A00001 = {
+			isa = PBXGroup;
+			children = (
+				8B0A00052C00000100A00001 /* RentProof */,
+				8B0A00042C00000100A00001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8B0A00042C00000100A00001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8B0A00012C00000100A00001 /* RentProof.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8B0A00052C00000100A00001 /* RentProof */ = {
+			isa = PBXGroup;
+			children = (
+				8B0A10002C00000100A00001 /* RentProofApp.swift */,
+				8B0A10212C00000100A00001 /* RentProofTheme.swift */,
+				8B0A10022C00000100A00001 /* Models.swift */,
+				8B0A10042C00000100A00001 /* AppModel.swift */,
+				8B0A10302C00000100A00001 /* SupabaseConfig.swift */,
+				8B0A10352C00000100A00001 /* OpenAIConfig.swift */,
+				8B0A100E2C00000100A00001 /* CameraVideoPicker.swift */,
+				8B0A102C2C00000100A00001 /* PDFDocumentPicker.swift */,
+				8B0A10392C00000100A00001 /* PDFViewer.swift */,
+				8B0A00062C00000100A00001 /* Services */,
+				8B0A00072C00000100A00001 /* Views */,
+				8B0A00082C00000100A00001 /* Resources */,
+			);
+			path = RentProof;
+			sourceTree = "<group>";
+		};
+		8B0A00062C00000100A00001 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				8B0A10062C00000100A00001 /* AuthService.swift */,
+				8B0A10082C00000100A00001 /* CloudStore.swift */,
+				8B0A100A2C00000100A00001 /* NotificationService.swift */,
+				8B0A100C2C00000100A00001 /* VideoStorageService.swift */,
+				8B0A102A2C00000100A00001 /* LeasePDFStorageService.swift */,
+				8B0A10372C00000100A00001 /* LeaseAIReviewService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		8B0A00072C00000100A00001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				8B0A10102C00000100A00001 /* AuthView.swift */,
+				8B0A10122C00000100A00001 /* HomeView.swift */,
+				8B0A10142C00000100A00001 /* LeaseReviewView.swift */,
+				8B0A10162C00000100A00001 /* PaymentsView.swift */,
+				8B0A10182C00000100A00001 /* WalkthroughView.swift */,
+				8B0A101A2C00000100A00001 /* AreaDetailView.swift */,
+				8B0A101C2C00000100A00001 /* RentReminderView.swift */,
+				8B0A101E2C00000100A00001 /* SummaryView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		8B0A00082C00000100A00001 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8B0A10202C00000100A00001 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8B0A00092C00000100A00001 /* RentProof */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8B0A00152C00000100A00001 /* Build configuration list for PBXNativeTarget "RentProof" */;
+			buildPhases = (
+				8B0A000A2C00000100A00001 /* Sources */,
+				8B0A00022C00000100A00001 /* Frameworks */,
+				8B0A000B2C00000100A00001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RentProof;
+			packageProductDependencies = (
+				8B0A10322C00000100A00001 /* Supabase */,
+			);
+			productName = RentProof;
+			productReference = 8B0A00012C00000100A00001 /* RentProof.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8B0A000C2C00000100A00001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					8B0A00092C00000100A00001 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+				};
+			};
+			buildConfigurationList = 8B0A000F2C00000100A00001 /* Build configuration list for PBXProject "RentProof" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8B0A00032C00000100A00001;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8B0A10342C00000100A00001 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8B0A00042C00000100A00001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8B0A00092C00000100A00001 /* RentProof */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8B0A000B2C00000100A00001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8B0A000A2C00000100A00001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8B0A10012C00000100A00001 /* RentProofApp.swift in Sources */,
+				8B0A10222C00000100A00001 /* RentProofTheme.swift in Sources */,
+				8B0A10032C00000100A00001 /* Models.swift in Sources */,
+				8B0A10052C00000100A00001 /* AppModel.swift in Sources */,
+				8B0A10312C00000100A00001 /* SupabaseConfig.swift in Sources */,
+				8B0A10362C00000100A00001 /* OpenAIConfig.swift in Sources */,
+				8B0A10072C00000100A00001 /* AuthService.swift in Sources */,
+				8B0A10092C00000100A00001 /* CloudStore.swift in Sources */,
+				8B0A100B2C00000100A00001 /* NotificationService.swift in Sources */,
+				8B0A100D2C00000100A00001 /* VideoStorageService.swift in Sources */,
+				8B0A100F2C00000100A00001 /* CameraVideoPicker.swift in Sources */,
+				8B0A102D2C00000100A00001 /* PDFDocumentPicker.swift in Sources */,
+				8B0A103A2C00000100A00001 /* PDFViewer.swift in Sources */,
+				8B0A102B2C00000100A00001 /* LeasePDFStorageService.swift in Sources */,
+				8B0A10382C00000100A00001 /* LeaseAIReviewService.swift in Sources */,
+				8B0A10112C00000100A00001 /* AuthView.swift in Sources */,
+				8B0A10132C00000100A00001 /* HomeView.swift in Sources */,
+				8B0A10152C00000100A00001 /* LeaseReviewView.swift in Sources */,
+				8B0A10172C00000100A00001 /* PaymentsView.swift in Sources */,
+				8B0A10192C00000100A00001 /* WalkthroughView.swift in Sources */,
+				8B0A101B2C00000100A00001 /* AreaDetailView.swift in Sources */,
+				8B0A101D2C00000100A00001 /* RentReminderView.swift in Sources */,
+				8B0A101F2C00000100A00001 /* SummaryView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		8B0A00102C00000100A00001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8B0A00112C00000100A00001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES_AGGRESSIVE;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8B0A00162C00000100A00001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = RentProof/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.RentProof;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8B0A00172C00000100A00001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = RentProof/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.RentProof;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8B0A000F2C00000100A00001 /* Build configuration list for PBXProject "RentProof" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8B0A00102C00000100A00001 /* Debug */,
+				8B0A00112C00000100A00001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8B0A00152C00000100A00001 /* Build configuration list for PBXNativeTarget "RentProof" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8B0A00162C00000100A00001 /* Debug */,
+				8B0A00172C00000100A00001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8B0A10342C00000100A00001 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8B0A10322C00000100A00001 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8B0A10342C00000100A00001 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 8B0A000C2C00000100A00001 /* Project object */;
+}
