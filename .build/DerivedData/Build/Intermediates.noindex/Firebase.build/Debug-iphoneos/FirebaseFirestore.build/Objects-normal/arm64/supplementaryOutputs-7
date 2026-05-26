@@ -1,0 +1,51 @@
+{
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/Firestore/Swift/Source/SwiftAPI/Pipeline/Expressions/Field.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/Field.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/Field.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/Field.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/Field.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/Field.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/Firestore/Swift/Source/SwiftAPI/Pipeline/Expressions/FunctionExpressions/ArrayExpression.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/ArrayExpression.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/ArrayExpression.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/ArrayExpression.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/ArrayExpression.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/ArrayExpression.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/Firestore/Swift/Source/SwiftAPI/Pipeline/Expressions/FunctionExpressions/BooleanExpression/BooleanExpression.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/BooleanExpression.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/BooleanExpression.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/BooleanExpression.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/BooleanExpression.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/BooleanExpression.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/Firestore/Swift/Source/SwiftAPI/Pipeline/Expressions/FunctionExpressions/BooleanExpression/DocumentSearchExpressions.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/DocumentSearchExpressions.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/DocumentSearchExpressions.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/DocumentSearchExpressions.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/DocumentSearchExpressions.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/DocumentSearchExpressions.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/Firestore/Swift/Source/SwiftAPI/Pipeline/Expressions/FunctionExpressions/ConditionalExpression.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/ConditionalExpression.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/ConditionalExpression.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/ConditionalExpression.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/ConditionalExpression.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/ConditionalExpression.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/Firestore/Swift/Source/SwiftAPI/Pipeline/Expressions/FunctionExpressions/CurrentTimestamp.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/CurrentTimestamp.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/CurrentTimestamp.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/CurrentTimestamp.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/CurrentTimestamp.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/CurrentTimestamp.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/Firestore/Swift/Source/SwiftAPI/Pipeline/Expressions/FunctionExpressions/ErrorExpression.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/ErrorExpression.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/ErrorExpression.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/ErrorExpression.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/ErrorExpression.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseFirestore.build/Objects-normal/arm64/ErrorExpression.swiftdeps"
+  }
+}

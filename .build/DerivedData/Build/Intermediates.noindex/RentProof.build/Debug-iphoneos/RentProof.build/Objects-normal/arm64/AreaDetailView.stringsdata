@@ -1,0 +1,80 @@
+{
+  "source": "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Views/AreaDetailView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Area name",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 23
+        }
+      },
+      {
+        "comment": "",
+        "key": "Condition",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 26
+        }
+      },
+      {
+        "comment": "",
+        "key": "Video saved",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 48
+        }
+      },
+      {
+        "comment": "",
+        "key": "Record Again",
+        "location": {
+          "startingColumn": 57,
+          "startingLine": 43
+        }
+      },
+      {
+        "comment": "",
+        "key": "Record Video",
+        "location": {
+          "startingColumn": 74,
+          "startingLine": 43
+        }
+      },
+      {
+        "comment": "",
+        "key": "Watch Video",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 55
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld/%lld",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 78
+        }
+      },
+      {
+        "comment": "",
+        "key": "Video Evidence",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 223
+        }
+      },
+      {
+        "comment": "",
+        "key": "Done",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 226
+        }
+      }
+    ]
+  },
+  "version": 1
+}

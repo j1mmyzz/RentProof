@@ -1,0 +1,23 @@
+{
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/FirebaseStorage/Sources/Internal/StorageListTask.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseStorage.build/Objects-normal/arm64/StorageListTask.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseStorage.build/Objects-normal/arm64/StorageListTask.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseStorage.build/Objects-normal/arm64/StorageListTask.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseStorage.build/Objects-normal/arm64/StorageListTask.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseStorage.build/Objects-normal/arm64/StorageListTask.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/FirebaseStorage/Sources/Internal/StoragePath.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseStorage.build/Objects-normal/arm64/StoragePath.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseStorage.build/Objects-normal/arm64/StoragePath.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseStorage.build/Objects-normal/arm64/StoragePath.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseStorage.build/Objects-normal/arm64/StoragePath.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseStorage.build/Objects-normal/arm64/StoragePath.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/FirebaseStorage/Sources/Internal/StorageTaskState.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseStorage.build/Objects-normal/arm64/StorageTaskState.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseStorage.build/Objects-normal/arm64/StorageTaskState.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseStorage.build/Objects-normal/arm64/StorageTaskState.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseStorage.build/Objects-normal/arm64/StorageTaskState.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseStorage.build/Objects-normal/arm64/StorageTaskState.swiftdeps"
+  }
+}

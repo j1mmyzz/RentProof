@@ -1,0 +1,93 @@
+{
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/FirebaseAuth/Sources/Swift/SystemService/AuthAPNSTokenType.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthAPNSTokenType.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthAPNSTokenType.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthAPNSTokenType.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthAPNSTokenType.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthAPNSTokenType.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/FirebaseAuth/Sources/Swift/SystemService/AuthAppCredential.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthAppCredential.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthAppCredential.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthAppCredential.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthAppCredential.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthAppCredential.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/FirebaseAuth/Sources/Swift/SystemService/AuthAppCredentialManager.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthAppCredentialManager.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthAppCredentialManager.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthAppCredentialManager.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthAppCredentialManager.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthAppCredentialManager.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/FirebaseAuth/Sources/Swift/SystemService/AuthNotificationManager.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthNotificationManager.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthNotificationManager.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthNotificationManager.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthNotificationManager.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthNotificationManager.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/FirebaseAuth/Sources/Swift/SystemService/AuthStoredUserManager.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthStoredUserManager.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthStoredUserManager.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthStoredUserManager.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthStoredUserManager.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AuthStoredUserManager.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/FirebaseAuth/Sources/Swift/SystemService/SecureTokenService.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/SecureTokenService.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/SecureTokenService.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/SecureTokenService.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/SecureTokenService.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/SecureTokenService.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/FirebaseAuth/Sources/Swift/SystemService/TokenRefreshCoalescer.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/TokenRefreshCoalescer.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/TokenRefreshCoalescer.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/TokenRefreshCoalescer.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/TokenRefreshCoalescer.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/TokenRefreshCoalescer.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/FirebaseAuth/Sources/Swift/User/AdditionalUserInfo.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AdditionalUserInfo.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AdditionalUserInfo.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AdditionalUserInfo.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AdditionalUserInfo.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/AdditionalUserInfo.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/FirebaseAuth/Sources/Swift/User/User.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/User.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/User.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/User.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/User.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/User.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/FirebaseAuth/Sources/Swift/User/UserInfo.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserInfo.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserInfo.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserInfo.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserInfo.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserInfo.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/FirebaseAuth/Sources/Swift/User/UserInfoImpl.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserInfoImpl.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserInfoImpl.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserInfoImpl.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserInfoImpl.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserInfoImpl.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/FirebaseAuth/Sources/Swift/User/UserMetadata.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserMetadata.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserMetadata.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserMetadata.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserMetadata.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserMetadata.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/FirebaseAuth/Sources/Swift/User/UserProfileChangeRequest.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserProfileChangeRequest.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserProfileChangeRequest.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserProfileChangeRequest.dia",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserProfileChangeRequest.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphoneos/FirebaseAuth.build/Objects-normal/arm64/UserProfileChangeRequest.swiftdeps"
+  }
+}

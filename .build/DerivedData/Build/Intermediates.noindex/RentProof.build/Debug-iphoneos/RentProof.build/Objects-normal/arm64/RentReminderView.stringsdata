@@ -1,0 +1,64 @@
+{
+  "source": "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Views/RentReminderView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Rent Reminder",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 59
+        }
+      },
+      {
+        "comment": "",
+        "key": "Save Reminder",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 37
+        }
+      },
+      {
+        "comment": "",
+        "key": "Example: choose 1 if rent is due on the 1st of every month.",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 26
+        }
+      },
+      {
+        "comment": "",
+        "key": "Enable rent reminders",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 16
+        }
+      },
+      {
+        "comment": "",
+        "key": "Rent amount",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 18
+        }
+      },
+      {
+        "comment": "",
+        "key": "Day of the month: %lld",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 22
+        }
+      },
+      {
+        "comment": "",
+        "key": "Remind %lld days before",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 30
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,120 @@
+{
+  "source": "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Views/LeaseReviewView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Lease Review",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 135
+        }
+      },
+      {
+        "comment": "",
+        "key": "RentProof helps flag things to review, but it is not legal advice.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 127
+        }
+      },
+      {
+        "comment": "",
+        "key": "Uploading lease...",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 51
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reviewing lease...",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 81
+        }
+      },
+      {
+        "comment": "",
+        "key": "Choose a PDF from Files",
+        "location": {
+          "startingColumn": 94,
+          "startingLine": 36
+        }
+      },
+      {
+        "comment": "",
+        "key": "PDF uploaded to your account",
+        "location": {
+          "startingColumn": 122,
+          "startingLine": 36
+        }
+      },
+      {
+        "comment": "",
+        "key": "Replace PDF",
+        "location": {
+          "startingColumn": 77,
+          "startingLine": 45
+        }
+      },
+      {
+        "comment": "",
+        "key": "Upload PDF",
+        "location": {
+          "startingColumn": 93,
+          "startingLine": 45
+        }
+      },
+      {
+        "comment": "",
+        "key": "View PDF",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review with AI",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 75
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 230
+        }
+      },
+      {
+        "comment": "",
+        "key": "/100",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 234
+        }
+      },
+      {
+        "comment": "",
+        "key": "Lease PDF",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 297
+        }
+      },
+      {
+        "comment": "",
+        "key": "Done",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 300
+        }
+      }
+    ]
+  },
+  "version": 1
+}

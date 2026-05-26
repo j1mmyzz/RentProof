@@ -1,0 +1,80 @@
+{
+  "source": "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Views/WalkthroughView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Walkthrough",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 80
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add Area",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 86
+        }
+      },
+      {
+        "comment": "",
+        "key": "Room Walkthrough",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 16
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add each area, record a video, then mark the condition before move-in.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 19
+        }
+      },
+      {
+        "comment": "",
+        "key": "No areas yet",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 30
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add each room or area before recording your move-in walkthrough.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 32
+        }
+      },
+      {
+        "comment": "",
+        "key": "Video saved",
+        "location": {
+          "startingColumn": 68,
+          "startingLine": 60
+        }
+      },
+      {
+        "comment": "",
+        "key": "Needs video",
+        "location": {
+          "startingColumn": 84,
+          "startingLine": 60
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add Area",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 82
+        }
+      }
+    ]
+  },
+  "version": 1
+}

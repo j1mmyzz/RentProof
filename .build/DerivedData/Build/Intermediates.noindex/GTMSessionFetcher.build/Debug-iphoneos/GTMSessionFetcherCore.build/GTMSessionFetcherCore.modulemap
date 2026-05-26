@@ -1,0 +1,4 @@
+module GTMSessionFetcherCore {
+umbrella "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/SourcePackages/checkouts/gtm-session-fetcher/Sources/Core/Public"
+export *
+}

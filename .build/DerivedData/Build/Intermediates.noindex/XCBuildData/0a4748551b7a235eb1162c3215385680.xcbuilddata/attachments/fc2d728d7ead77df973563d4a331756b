@@ -1,0 +1,239 @@
+{
+  "" : {
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProof-primary.dia",
+    "emit-module-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProof-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProof-primary-emit-module.dia",
+    "pch" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProof-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProof-primary.swiftdeps"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/AppModel.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AppModel.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AppModel.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AppModel.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AppModel.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AppModel.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AppModel.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AppModel.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AppModel~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/CameraVideoPicker.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/CameraVideoPicker.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/CameraVideoPicker.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/CameraVideoPicker.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/CameraVideoPicker.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/CameraVideoPicker.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/CameraVideoPicker.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/CameraVideoPicker.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/CameraVideoPicker~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Models.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/Models.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/Models.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/Models.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/Models.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/Models.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/Models.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/Models.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/Models~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/OpenAIConfig.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/OpenAIConfig.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/OpenAIConfig.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/OpenAIConfig.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/OpenAIConfig.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/OpenAIConfig.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/OpenAIConfig.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/OpenAIConfig.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/OpenAIConfig~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/PDFDocumentPicker.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PDFDocumentPicker.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PDFDocumentPicker.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PDFDocumentPicker.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PDFDocumentPicker.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PDFDocumentPicker.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PDFDocumentPicker.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PDFDocumentPicker.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PDFDocumentPicker~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/PDFViewer.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PDFViewer.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PDFViewer.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PDFViewer.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PDFViewer.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PDFViewer.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PDFViewer.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PDFViewer.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PDFViewer~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/RentProofApp.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProofApp.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProofApp.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProofApp.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProofApp.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProofApp.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProofApp.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProofApp.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProofApp~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/RentProofTheme.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProofTheme.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProofTheme.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProofTheme.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProofTheme.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProofTheme.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProofTheme.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProofTheme.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentProofTheme~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Services/AuthService.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AuthService.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AuthService.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AuthService.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AuthService.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AuthService.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AuthService.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AuthService.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AuthService~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Services/CloudStore.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/CloudStore.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/CloudStore.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/CloudStore.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/CloudStore.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/CloudStore.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/CloudStore.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/CloudStore.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/CloudStore~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Services/LeaseAIReviewService.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeaseAIReviewService.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeaseAIReviewService.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeaseAIReviewService.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeaseAIReviewService.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeaseAIReviewService.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeaseAIReviewService.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeaseAIReviewService.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeaseAIReviewService~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Services/LeasePDFStorageService.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeasePDFStorageService.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeasePDFStorageService.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeasePDFStorageService.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeasePDFStorageService.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeasePDFStorageService.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeasePDFStorageService.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeasePDFStorageService.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeasePDFStorageService~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Services/NotificationService.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/NotificationService.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/NotificationService.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/NotificationService.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/NotificationService.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/NotificationService.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/NotificationService.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/NotificationService.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/NotificationService~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Services/VideoStorageService.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/VideoStorageService.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/VideoStorageService.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/VideoStorageService.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/VideoStorageService.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/VideoStorageService.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/VideoStorageService.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/VideoStorageService.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/VideoStorageService~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/SupabaseConfig.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/SupabaseConfig.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/SupabaseConfig.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/SupabaseConfig.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/SupabaseConfig.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/SupabaseConfig.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/SupabaseConfig.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/SupabaseConfig.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/SupabaseConfig~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Views/AreaDetailView.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AreaDetailView.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AreaDetailView.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AreaDetailView.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AreaDetailView.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AreaDetailView.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AreaDetailView.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AreaDetailView.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AreaDetailView~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Views/AuthView.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AuthView.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AuthView.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AuthView.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AuthView.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AuthView.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AuthView.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AuthView.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/AuthView~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Views/HomeView.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/HomeView.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/HomeView.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/HomeView.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/HomeView.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/HomeView.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/HomeView.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/HomeView.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/HomeView~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Views/LeaseReviewView.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeaseReviewView.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeaseReviewView.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeaseReviewView.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeaseReviewView.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeaseReviewView.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeaseReviewView.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeaseReviewView.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/LeaseReviewView~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Views/PaymentsView.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PaymentsView.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PaymentsView.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PaymentsView.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PaymentsView.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PaymentsView.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PaymentsView.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PaymentsView.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/PaymentsView~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Views/RentReminderView.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentReminderView.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentReminderView.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentReminderView.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentReminderView.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentReminderView.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentReminderView.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentReminderView.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/RentReminderView~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Views/SummaryView.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/SummaryView.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/SummaryView.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/SummaryView.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/SummaryView.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/SummaryView.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/SummaryView.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/SummaryView.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/SummaryView~partial.swiftmodule"
+  },
+  "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Views/WalkthroughView.swift" : {
+    "const-values" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/WalkthroughView.swiftconstvalues",
+    "dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/WalkthroughView.d",
+    "diagnostics" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/WalkthroughView.dia",
+    "index-unit-output-path" : "/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/WalkthroughView.o",
+    "llvm-bc" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/WalkthroughView.bc",
+    "object" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/WalkthroughView.o",
+    "swift-dependencies" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/WalkthroughView.swiftdeps",
+    "swiftmodule" : "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/.build/DerivedData/Build/Intermediates.noindex/RentProof.build/Debug-iphoneos/RentProof.build/Objects-normal/arm64/WalkthroughView~partial.swiftmodule"
+  }
+}

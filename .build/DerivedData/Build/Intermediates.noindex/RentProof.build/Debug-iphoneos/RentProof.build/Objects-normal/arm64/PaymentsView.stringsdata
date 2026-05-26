@@ -1,0 +1,48 @@
+{
+  "source": "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Views/PaymentsView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Payments",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 24
+        }
+      },
+      {
+        "comment": "",
+        "key": "Security deposit paid",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 14
+        }
+      },
+      {
+        "comment": "",
+        "key": "First month rent paid",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 15
+        }
+      },
+      {
+        "comment": "",
+        "key": "Payment receipt saved",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 16
+        }
+      },
+      {
+        "comment": "",
+        "key": "Keys/access confirmed",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 17
+        }
+      }
+    ]
+  },
+  "version": 1
+}

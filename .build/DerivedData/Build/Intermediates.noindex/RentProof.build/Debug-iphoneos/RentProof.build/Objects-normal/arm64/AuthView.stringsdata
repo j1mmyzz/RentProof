@@ -1,0 +1,72 @@
+{
+  "source": "/Users/jimmyzheng/Documents/Codex/2026-05-24/come-up-with-some-ios-app/RentProof/Views/AuthView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "RentProof",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 22
+        }
+      },
+      {
+        "comment": "",
+        "key": "Document your move-in before the semester gets loud.",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 26
+        }
+      },
+      {
+        "comment": "",
+        "key": "Email",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 39
+        }
+      },
+      {
+        "comment": "",
+        "key": "Password",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 44
+        }
+      },
+      {
+        "comment": "",
+        "key": "Create account",
+        "location": {
+          "startingColumn": 60,
+          "startingLine": 63
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sign in",
+        "location": {
+          "startingColumn": 79,
+          "startingLine": 63
+        }
+      },
+      {
+        "comment": "",
+        "key": "I already have an account",
+        "location": {
+          "startingColumn": 60,
+          "startingLine": 75
+        }
+      },
+      {
+        "comment": "",
+        "key": "Create a new account",
+        "location": {
+          "startingColumn": 90,
+          "startingLine": 75
+        }
+      }
+    ]
+  },
+  "version": 1
+}
